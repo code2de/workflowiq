@@ -4,6 +4,8 @@ WorkflowIQ is an enterprise workflow automation platform designed to simplify an
 
 ---
 
+## deployed live on Streamlit : https://workflowiq.streamlit.app/
+
 ## ⚡ Key MVP Features
 
 1. **Role-Based Workspaces**: Multi-page app showing tailored dashboards for Employees, Managers, and Admins.
